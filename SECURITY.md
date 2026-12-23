@@ -15,7 +15,8 @@ If you do not see that button, open a public issue that only asks for a private 
 Please include:
 
 1. A description of the vulnerability and its impact.
-2. Steps to reproduce it. A minimal code sample or repository is ideal.
+2. Steps to reproduce it. A minimal code sample in the report is ideal.
+   If you need a repository, keep it private and mention it in the report. We will reply with the accounts to invite.
 3. The affected versions, or the URL of the affected service.
 
 ## What to Expect
